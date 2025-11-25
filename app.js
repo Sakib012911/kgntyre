@@ -2,7 +2,7 @@ const express = require('express');
 const path=require("path")
 const app = express();
 const mongoose=require("mongoose");
-const port = 3000;
+const port = 80;
 
 
 mongoose.connect('mongodb://localhost:27017/contactinfo');
